@@ -1,0 +1,22 @@
+{
+  "name": "projeto-qa-playw",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alison0888/projeto-qa-playw.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alison0888/projeto-qa-playw/issues"
+  },
+  "homepage": "https://github.com/Alison0888/projeto-qa-playw#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  }
+}
